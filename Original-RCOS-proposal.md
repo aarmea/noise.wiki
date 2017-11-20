@@ -1,4 +1,4 @@
-I originally proposed this project as an [RPI RCOS](https://rcos.io/) project. Here's the full text of the original proposal:
+I originally proposed this project as an [RPI RCOS](https://rcos.io/) project, so I've included the original text here for archival purposes. The ideas here may be inaccurate or incomplete.
 
 ------------------
 

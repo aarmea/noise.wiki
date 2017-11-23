@@ -24,7 +24,7 @@ General idea
 * Plug in the phone to a two-way radio via the headphone jack using a crossover cable (headphone out <-> microphone in on both ends), and use it like a modem
 * Maybe establish a specific set of channels to be used for Noise?
 * Open question: Does this violate FCC rules? There are many *unlicensed* standards, like FRS and GMRS
-* Open question: Will we be able to control when the radio is transmitting from the app? 2.5mm headsets can have a push-to-talk button, so hopefully this can be triggered by a channel on the headphone out -- definitely need to test this
+* Open question: Will we be able to control when the radio is transmitting from the app? 2.5mm headsets can have a push-to-talk button, so hopefully this can be triggered by a channel on the headphone out -- see [this pinout](http://pinoutguide.com/HeadsetsHeadphones/motorola_talkabout_pinout.shtml), definitely need to test this
 * Quiet, an Android softmodem library: <https://github.com/quiet/org.quietmodem.Quiet>
 
 #### Broadcast protocol

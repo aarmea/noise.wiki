@@ -1,1 +1,1 @@
-Welcome to the noise wiki!
+Noise: a software-only implementation of [epidemic routing](http://issg.cs.duke.edu/epidemic/epidemic.pdf) for commodity phones in adversarial conditions.

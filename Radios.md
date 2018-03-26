@@ -1,7 +1,7 @@
 Noise should work across multiple radios to decrease the barrier to entry but still allow for long-range communication.
 
 ## Discovery
-Bluetooth LE
+Bluetooth LE - this is discussed in more detail [on my blog](https://albertarmea.com/post/bt-auto-connect/).
 
 ## Syncing
 ### Bluetooth
